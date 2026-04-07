@@ -93,6 +93,7 @@ func main() {
 	} else {
 		fmt.Println(string(jsonData))
 	}
+	fmt.Println("Pipeline step statuses collected successfully and saved to", cfg.OutputFile)
 }
 
 func parseFlags() Config {
